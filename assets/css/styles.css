@@ -103,7 +103,7 @@ img,canvas{display:block;max-width:100%}
 @media (hover:hover){.term__try button:hover{background:var(--panel2);color:var(--cyan)}}
 /* A control appears only once the script behind it has loaded. */
 html:not(.scenes) :is(.ctl__play,.proj__demo,.live),html:not(.prompt) :is(.term__in,.term__try){display:none}
-.hero__photo img{width:100%;height:auto;aspect-ratio:53/62;object-fit:cover;object-position:49% 20%;border-radius:var(--r);box-shadow:0 0 0 1px var(--line),0 0 0 7px rgba(255,255,255,.06),0 24px 80px -16px rgba(34,211,238,.42)}
+.hero__photo img{display:block;width:auto;max-width:100%;height:auto;margin-inline:auto;border-radius:var(--r);box-shadow:0 0 0 1px var(--line),0 0 0 7px rgba(255,255,255,.06),0 24px 80px -16px rgba(34,211,238,.42)}
 
 /* About */
 .about{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem clamp(2.5rem,6vw,6rem)}
@@ -283,7 +283,6 @@ address{font-style:normal;margin-block:1.75rem 0;display:grid;gap:.9rem}
   .hero__in{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "photo" "term"}
   .term__out{height:13.5rem}
   .hero h1{font-size:clamp(2.6rem,12vw,5rem)}
-  .hero__photo img{aspect-ratio:1;object-position:49% 12%}
   .about,.more,.industry,.teach,.contact,.talks,.projects,.edu,.pipeline{grid-template-columns:minmax(0,1fr)}
   .proj--wide{gap:1.5rem}
   .proj .proj__view{aspect-ratio:4/3}
